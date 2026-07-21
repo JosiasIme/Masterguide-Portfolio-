@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="56" stroke="#e3b23c" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="60" cy="60" r="40" stroke="#e3b23c" stroke-opacity="0.35" stroke-width="1"/>
+  <path d="M60 12 L66 55 L60 60 L54 55 Z" fill="#e3b23c" fill-opacity="0.85"/>
+  <path d="M60 108 L66 65 L60 60 L54 65 Z" fill="#f5f2ea" fill-opacity="0.55"/>
+  <path d="M12 60 L55 54 L60 60 L55 66 Z" fill="#f5f2ea" fill-opacity="0.3"/>
+  <path d="M108 60 L65 54 L60 60 L65 66 Z" fill="#f5f2ea" fill-opacity="0.3"/>
+  <circle cx="60" cy="60" r="4" fill="#f5f2ea"/>
+  <text x="60" y="26" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#e3b23c" fill-opacity="0.8">N</text>
+</svg>

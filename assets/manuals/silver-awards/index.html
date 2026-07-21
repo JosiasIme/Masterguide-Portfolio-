@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resources related to Silver Award requirements and guidance.">
+    <title>Silver Awards | Manuals | Master Guide</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../../css/style.css">
+</head>
+
+<body class="manuals-page">
+
+<div class="side-banner"></div>
+
+<!-- NAV -->
+<nav class="top-nav">
+    <div class="nav-container">
+        <a href="../../../index.html" class="nav-brand">Master Guide</a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="../../../index.html">Home</a></li>
+            <li><a href="../../../article/article.html">Article</a></li>
+            <li><a href="../../../index.html#journey">Journey</a></li>
+            <li><a href="../../../fellow-pathfinders.html">Fellow Pathfinders</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<header class="page-header">
+    <div class="section-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../../../index.html">Home</a>
+            <span>&rsaquo;</span>
+            <a href="../../../manuals.html">Manuals</a>
+            <span>&rsaquo;</span>
+            <span>Silver Awards</span>
+        </nav>
+
+        <h1>Silver Awards</h1>
+
+        <div class="article-style-intro">
+            <p>Resources related to Silver Award requirements and guidance.</p>
+        </div>
+
+        <a href="../../../manuals.html" class="primary-link back-btn">
+            &larr; Back to Manuals
+        </a>
+
+    </div>
+</header>
+
+<!-- PDF LIST -->
+<main class="page-section">
+    <div class="section-content">
+
+        <!-- SEARCH -->
+        <input
+            type="text"
+            id="pdf-search"
+            class="pdf-search"
+            placeholder="Search silver awards..."
+            aria-label="Search Silver Awards"
+        >
+
+        <!-- PDF ITEMS (Injected by JS) -->
+        <div id="pdf-list" class="pdf-list"></div>
+
+    </div>
+</main>
+
+<!-- PDF MODAL -->
+<div id="pdf-modal" class="pdf-modal hidden">
+    <div class="pdf-modal-overlay"></div>
+    <div class="pdf-modal-content" role="dialog" aria-modal="true">
+        <button id="pdf-close" aria-label="Close PDF">&#10005;</button>
+        <iframe id="pdf-frame" title="PDF Preview"></iframe>
+    </div>
+</div>
+
+<!-- JS -->
+<script src="../../../js/pdf-list.js"></script>
+<script src="../../../js/enhance.js"></script>
+<script src="../../../js/nav.js"></script>
+
+</body>
+</html>
